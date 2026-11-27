@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Sasheni Kariyawasam 👋
 
-<!--
-**IT25101703/IT25101703** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT Undergraduate  
+🤖 Interested in Artificial Intelligence and Technology  
+💻 Learning Python and Software Development
 
-Here are some ideas to get you started:
+##  About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- I'm an IT undergraduate passionate about technology.
+- I'm interested in Artificial Intelligence and Machine Learning.
+- I enjoy learning new technologies and building projects.
+- I'm continuously improving my programming skills.
+
+##  Skills & Technologies
+
+- Python (Learning)
+- Git & GitHub
+- Artificial Intelligence (Learning)
+- Machine Learning (Learning)
+
+## 📂 My Projects
+
+- Wedding Management System
+- Online Ticket Booking System
+
+## 🎯 My Goals
+
+- Improve my programming skills.
+- Build real-world software projects.
+- Develop my knowledge in AI and Machine Learning.
+- Become an AI professional.
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/IT25101703
